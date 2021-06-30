@@ -2,7 +2,7 @@
 
 #  Send static files with Express 
 
-Riprendi il [progetto precedente](https://docs.google.com/document/d/1vHVfaifEwroLRDEtufKLbFYEnJvi0xSN3iaBFcV_G6I/) e crea un nuovo progetto Node all’interno di una cartella chiamata EXPRESS_STATIC_FILES, installa express e avvia il progetto come nell’esercizio precedente.
+Riprendi il [progetto precedente](https://github.com/malizia-g/ESEMPI_EXPRESS/wiki) e crea un nuovo progetto Node all’interno di una cartella chiamata EXPRESS_STATIC_FILES, installa express e avvia il progetto come nell’esercizio precedente.
 
 Modifica la chiamata alla funzione get di Express come segue
 
