@@ -18,8 +18,7 @@ app.get('/', function(req,res) {
 E crea un file index.html all’interno del tuo progetto (Scrivi “Ciao Mondo” all’interno del file)
 
 
-
-![file_structure](https://user-images.githubusercontent.com/45386801/123924160-f6d78b00-d989-11eb-95a7-567f2f232eb3.jpg)
+![pasted image 0](https://user-images.githubusercontent.com/45386801/123924367-32725500-d98a-11eb-9d15-f448008a849a.png)
 
 
 Riavvia il progetto (node app.js) e riceverai un errore come output. Questo perché sendFile vuole il percorso assoluto in cui si trova il file index.html
