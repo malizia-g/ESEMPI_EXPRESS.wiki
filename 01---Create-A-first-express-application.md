@@ -44,7 +44,7 @@ Immettere app.js o qualsiasi altra cosa come nome del file principale. Se si des
 Il comando npm init ha generato un file package.json che contiene alcune informazioni (meta-dati) sulla nostra applicazione
 
 
-```
+```Javascript
 {
  "name": "esempio_express",
  "version": "1.0.0",
@@ -77,7 +77,7 @@ $ npm install express --save
 
 Nella directory `ESEMPIO_EXPRESS`, creare un file denominato app.js (o in qualsiasi modo abbiate chiamato l’entry point) e aggiungere il seguente codice:
 
-```
+```Javascript
 var express = require('express');
 var app = express(); 
 app.get('/', function (req, res) {
