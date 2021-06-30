@@ -7,7 +7,7 @@ Riprendi il [progetto precedente](https://github.com/malizia-g/ESEMPI_EXPRESS/wi
 Modifica la chiamata alla funzione get di Express come segue
 
 
-```
+```Javascript
 //assuming app is express Object.
 app.get('/', function(req,res) {
  res.sendFile('index.html');
@@ -26,7 +26,7 @@ Riavvia il progetto (node app.js) e riceverai un errore come output. Questo perc
 Passiamo quindi alla funzione sendFile il percorso in cui si trova la cartella del progetto + il nome del file che vogliamo restituire come homepage
 
 
-```
+```Javascript
 const path = require('path');
 
 app.get('/',function(req,res){
@@ -54,7 +54,7 @@ Crea dunque le tre pagine index, about e sitemap (Scrivi quello che vuoi nelle p
 E modifica il file app.js aggiungendo i due metodi get necessari a raggiungere le due nuove pagine come  nell’esempio sotto.
 
 
-```
+```Javascript
 app.get('/about',function(req,res){
  res.sendFile(path.join(__dirname,'about.html')); //__dirname : Ritorna la cartella del progetto
 });
